@@ -1,0 +1,95 @@
+name: Submit an MCP server
+description: Suggest an MCP server for the Best MCP Servers list and bestmcpservers.ai.
+title: "[Submission]: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a server. Please read the [inclusion criteria](https://github.com/Partridge12/best-mcp-servers/blob/main/CONTRIBUTING.md#inclusion-criteria) first.
+        An automated check will look up the GitHub repo and comment with the results. Every submission is reviewed by a maintainer, and listing is not guaranteed.
+  - type: input
+    id: name
+    attributes:
+      label: Server name
+      placeholder: e.g. Playwright MCP
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repo URL
+      description: Leave blank only if this is an official vendor-hosted remote with no public repo.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: false
+  - type: input
+    id: package
+    attributes:
+      label: Package (npm, PyPI or OCI) or remote URL
+      description: How users install or connect to the server.
+      placeholder: e.g. npm @playwright/mcp, or https://mcp.example.com/mcp
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Developer Tools
+        - Databases
+        - Productivity & Project Management
+        - Search & Research
+        - Browser Automation
+        - Cloud & DevOps
+        - Monitoring & Observability
+        - AI & Agents
+        - Files & Documents
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: One-line description
+      description: What the server does, based on its README or docs.
+    validations:
+      required: true
+  - type: dropdown
+    id: official
+    attributes:
+      label: Is this an official vendor server?
+      description: Official means it is published by the vendor of the product it connects to.
+      options:
+        - "Yes, it is published by the vendor"
+        - "No, it is a community server"
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: relationship
+    attributes:
+      label: Your relationship to the server
+      placeholder: e.g. Maintainer, contributor, user
+    validations:
+      required: false
+  - type: checkboxes
+    id: criteria
+    attributes:
+      label: Inclusion criteria
+      description: Confirm each criterion that applies.
+      options:
+        - label: It has a public GitHub repo, or is an official vendor-hosted remote documented on the vendor's own domain.
+          required: true
+        - label: It is not archived and has a commit or release in the last 6 months.
+          required: true
+        - label: It is installable via npm, PyPI or OCI (Docker), or has a working remote URL.
+          required: true
+        - label: Its README documents its tools and setup.
+          required: true
+        - label: It is not a fork, duplicate, test, demo or template.
+          required: true
+        - label: It is an official vendor server, or a community server with 100 or more GitHub stars.
+          required: true
+        - label: I understand that submissions are reviewed and that listing is not guaranteed.
+          required: true

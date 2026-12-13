@@ -1,0 +1,38 @@
+name: Update or report a listing
+description: Suggest a correction to a listed server, or report one that is broken, archived or outdated.
+title: "[Update]: "
+labels: ["update"]
+body:
+  - type: input
+    id: server
+    attributes:
+      label: Server name
+    validations:
+      required: true
+  - type: input
+    id: listing
+    attributes:
+      label: Listing URL on bestmcpservers.ai
+      placeholder: https://bestmcpservers.ai/servers/...
+    validations:
+      required: false
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of update is this?
+      options:
+        - Wrong or outdated description
+        - Wrong links (repo, docs, website)
+        - Wrong category
+        - Server is archived, unmaintained or no longer available
+        - Server was renamed or moved
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Describe the change and link to a source (README, docs, release notes) if you can.
+    validations:
+      required: true
