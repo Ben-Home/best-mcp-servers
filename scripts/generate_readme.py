@@ -137,7 +137,7 @@ def render(data):
 
 def anchor(label):
     a = label.lower().replace("&", "").replace(",", "")
-    return "-".join(a.split())
+    return a.replace(" ", "-")
 
 
 def main():
