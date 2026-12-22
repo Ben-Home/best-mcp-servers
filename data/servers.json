@@ -1085,6 +1085,18 @@
       "official": true,
       "category": "productivity",
       "description": "Governed access to 10,000+ apps through Zapier."
+    },
+    {
+      "slug": "martllm",
+      "name": "MartLLM MCP",
+      "profile": "https://bestmcpservers.ai/servers/martllm",
+      "repo": "https://github.com/AL-Global-Org/martllm",
+      "docs": "https://martllm.com/docs/mcp",
+      "stars": 1,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "design-media",
+      "description": "Price an image, video, music or speech call on a market of sellers, then run it under a spend ceiling."
     }
   ]
 }
