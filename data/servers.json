@@ -1097,6 +1097,18 @@
       "official": true,
       "category": "design-media",
       "description": "Price an image, video, music or speech call on a market of sellers, then run it under a spend ceiling."
+    },
+    {
+      "slug": "linkedcamp",
+      "name": "LinkedCamp MCP",
+      "profile": null,
+      "repo": "https://github.com/LinkedCamp/linkedcamp-mcp",
+      "docs": "https://docs.linkedcamp.com/mcp/overview",
+      "stars": 1,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "comms",
+      "description": "Remote MCP server for LinkedIn and email outreach: campaigns, sequences, leads, unified inbox and analytics."
     }
   ]
 }
