@@ -38,7 +38,8 @@ def sort_key(s):
 
 
 def server_line(s):
-    parts = [f"**[{s['name']}]({s['profile']})**"]
+    link = s.get("profile") or s.get("repo") or s.get("docs") or SITE
+    parts = [f"**[{s['name']}]({link})**"]
     if s.get("official"):
         parts.append("`Official`")
     if s.get("repo"):
