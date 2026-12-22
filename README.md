@@ -7,7 +7,7 @@ A curated list of Model Context Protocol (MCP) servers for Claude, Cursor, VS Co
 
 This list has **83 servers** (64 official vendor servers and 19 community servers). Servers are sorted by GitHub stars, highest first. `Official` marks a server published by the vendor of the product it connects to. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
 
-Know a server that belongs here? [Submit it](#how-to-submit).
+Know a server that belongs here? **[Submit it with a pull request](#how-to-submit)** and it can be listed here and on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
 ## Contents
 
@@ -26,6 +26,7 @@ Know a server that belongs here? [Submit it](#how-to-submit).
 - [Maps, Travel & Weather](#maps-travel--weather) (1)
 - [Security](#security) (1)
 - [How to submit](#how-to-submit)
+- [Badge for your README](#badge-for-your-readme)
 - [Inclusion criteria](#inclusion-criteria)
 - [Data and contributing](#data-and-contributing)
 - [License](#license)
@@ -193,6 +194,18 @@ There are two ways to suggest a server:
 To fix or report an existing listing, [open an update issue](https://github.com/Partridge12/best-mcp-servers/issues/new?template=update-listing.yml).
 
 Every submission is reviewed by a maintainer. Meeting the criteria does not guarantee a listing.
+
+## Badge for your README
+
+Once your server is listed, you can optionally add this badge to your own README so users can find its install configs on bestmcpservers.ai:
+
+[![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
+
+```markdown
+[![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
+```
+
+To link straight to your listing, swap the URL for `https://bestmcpservers.ai/servers/<your-slug>`. The badge is optional and never a condition of listing.
 
 ## Inclusion criteria
 

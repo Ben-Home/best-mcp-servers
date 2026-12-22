@@ -70,6 +70,16 @@ and reports its star count. It then labels the submission `meets-criteria` or `n
 
 4. Commit `data/servers.json` and `README.md`, then open a pull request and fill in the checklist.
 
+## Optional badge
+
+After your server is listed, you can add this badge to your server's README. It links to [bestmcpservers.ai](https://bestmcpservers.ai); swap in `https://bestmcpservers.ai/servers/<your-slug>` to link to your own listing. It is optional and has no effect on review.
+
+[![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
+
+```markdown
+[![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
+```
+
 ## Review process
 
 - New submissions are labelled `submission`.
