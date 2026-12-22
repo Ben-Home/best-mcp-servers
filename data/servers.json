@@ -1133,6 +1133,18 @@
       "official": true,
       "category": "search",
       "description": "Remote MCP server for B2B people and company search, enrichment, work email verification and company website scraping."
+    },
+    {
+      "slug": "kite",
+      "name": "Kite MCP",
+      "profile": "https://bestmcpservers.ai/servers/kite",
+      "repo": "https://github.com/kitedotnew/kite-agent-plugins",
+      "docs": "https://kite.new",
+      "stars": 0,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "design-media",
+      "description": "Hosted MCP server that lets Claude, ChatGPT, Cursor or Codex draw editable layers on the Kite design canvas."
     }
   ]
 }

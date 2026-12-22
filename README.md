@@ -5,7 +5,7 @@
 
 A curated list of Model Context Protocol (MCP) servers for Claude, Cursor, VS Code and other AI clients. Browse every server with logos, tools, auth requirements and per-client install configs on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
-This list has **87 servers** (68 official vendor servers and 19 community servers). Servers are sorted by GitHub stars, highest first. `Official` marks a server published by the vendor of the product it connects to. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
+This list has **88 servers** (69 official vendor servers and 19 community servers). Servers are sorted by GitHub stars, highest first. `Official` marks a server published by the vendor of the product it connects to. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
 
 Know a server that belongs here? **[Submit it with a pull request](#how-to-submit)** and it can be listed here and on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
@@ -17,8 +17,8 @@ Know a server that belongs here? **[Submit it with a pull request](#how-to-submi
 - [Productivity & Project Management](#productivity--project-management) (10)
 - [Browser Automation](#browser-automation) (6)
 - [Cloud & DevOps](#cloud--devops) (6)
+- [Design, Image & Media](#design-image--media) (6)
 - [AI & Agents](#ai--agents) (5)
-- [Design, Image & Media](#design-image--media) (5)
 - [Files & Documents](#files--documents) (5)
 - [Monitoring & Observability](#monitoring--observability) (5)
 - [Finance & Payments](#finance--payments) (3)
@@ -121,16 +121,6 @@ Kubernetes, Terraform, cloud providers and deployment. [See this category on bes
 - **[Terraform MCP](https://bestmcpservers.ai/servers/terraform)** · `Official` · [GitHub](https://github.com/hashicorp/terraform-mcp-server) · ★ 1,565 — Terraform Registry and HCP Terraform integration for IaC workflows.
 - **[DigitalOcean MCP](https://bestmcpservers.ai/servers/digitalocean)** · `Official` · [GitHub](https://github.com/digitalocean-labs/mcp-digitalocean) · ★ 143 — Manage DigitalOcean resources through the API in natural language.
 
-## AI & Agents
-
-Model APIs, agent frameworks and orchestration. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/ai-llm).
-
-- **[Knowledge Graph Memory](https://bestmcpservers.ai/servers/mcp-memory)** · `Official` · [GitHub](https://github.com/modelcontextprotocol/servers) · ★ 92,831 (parent repo) — Persistent memory for Claude using a local knowledge graph.
-- **[Sequential Thinking](https://bestmcpservers.ai/servers/mcp-sequential-thinking)** · `Official` · [GitHub](https://github.com/modelcontextprotocol/servers) · ★ 92,831 (parent repo) — A tool for structured, reflective step-by-step problem solving.
-- **[Screenpipe MCP](https://bestmcpservers.ai/servers/screenpipe)** · `Official` · [GitHub](https://github.com/screenpipe/screenpipe) · ★ 22,765 (parent repo) — Search your screen recordings and audio transcriptions with AI.
-- **[Basic Memory](https://bestmcpservers.ai/servers/basic-memory)** · [GitHub](https://github.com/basicmachines-co/basic-memory) · ★ 4,931 — Local-first, Markdown-based knowledge graph shared by you and your AI.
-- **[Hugging Face MCP](https://bestmcpservers.ai/servers/hugging-face)** · `Official` · [GitHub](https://github.com/huggingface/hf-mcp-server) · ★ 330 — Connect your LLM to the Hugging Face Hub and Gradio apps.
-
 ## Design, Image & Media
 
 Design tools, image, audio and video.
@@ -140,6 +130,17 @@ Design tools, image, audio and video.
 - **[Figma MCP](https://bestmcpservers.ai/servers/figma)** · `Official` · [GitHub](https://github.com/figma/mcp-server-guide) · ★ 2,629 — Give coding agents design context from your Figma files.
 - **[OrkasVideoStudio](https://bestmcpservers.ai/servers/orkas-videostudio)** · `Official` · [GitHub](https://github.com/Orkas-AI/Orkas-VideoStudio) · ★ 676 (parent repo) — Create motion-graphics scenes and edit local video footage from a coding agent over stdio MCP.
 - **[MartLLM MCP](https://bestmcpservers.ai/servers/martllm)** · `Official` · [GitHub](https://github.com/AL-Global-Org/martllm) · ★ 1 — Price an image, video, music or speech call on a market of sellers, then run it under a spend ceiling.
+- **[Kite MCP](https://bestmcpservers.ai/servers/kite)** · `Official` · [GitHub](https://github.com/kitedotnew/kite-agent-plugins) · ★ 0 — Hosted MCP server that lets Claude, ChatGPT, Cursor or Codex draw editable layers on the Kite design canvas.
+
+## AI & Agents
+
+Model APIs, agent frameworks and orchestration. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/ai-llm).
+
+- **[Knowledge Graph Memory](https://bestmcpservers.ai/servers/mcp-memory)** · `Official` · [GitHub](https://github.com/modelcontextprotocol/servers) · ★ 92,831 (parent repo) — Persistent memory for Claude using a local knowledge graph.
+- **[Sequential Thinking](https://bestmcpservers.ai/servers/mcp-sequential-thinking)** · `Official` · [GitHub](https://github.com/modelcontextprotocol/servers) · ★ 92,831 (parent repo) — A tool for structured, reflective step-by-step problem solving.
+- **[Screenpipe MCP](https://bestmcpservers.ai/servers/screenpipe)** · `Official` · [GitHub](https://github.com/screenpipe/screenpipe) · ★ 22,765 (parent repo) — Search your screen recordings and audio transcriptions with AI.
+- **[Basic Memory](https://bestmcpservers.ai/servers/basic-memory)** · [GitHub](https://github.com/basicmachines-co/basic-memory) · ★ 4,931 — Local-first, Markdown-based knowledge graph shared by you and your AI.
+- **[Hugging Face MCP](https://bestmcpservers.ai/servers/hugging-face)** · `Official` · [GitHub](https://github.com/huggingface/hf-mcp-server) · ★ 330 — Connect your LLM to the Hugging Face Hub and Gradio apps.
 
 ## Files & Documents
 
