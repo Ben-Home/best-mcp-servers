@@ -5,16 +5,16 @@
 
 A curated list of Model Context Protocol (MCP) servers for Claude, Cursor, VS Code and other AI clients. Browse every server with logos, tools, auth requirements and per-client install configs on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
-This list has **86 servers** (67 official vendor servers and 19 community servers). Servers are sorted by GitHub stars, highest first. `Official` marks a server published by the vendor of the product it connects to. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
+This list has **87 servers** (68 official vendor servers and 19 community servers). Servers are sorted by GitHub stars, highest first. `Official` marks a server published by the vendor of the product it connects to. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
 
 Know a server that belongs here? **[Submit it with a pull request](#how-to-submit)** and it can be listed here and on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
 ## Contents
 
 - [Developer Tools](#developer-tools) (17)
+- [Search & Research](#search--research) (11)
 - [Databases](#databases) (10)
 - [Productivity & Project Management](#productivity--project-management) (10)
-- [Search & Research](#search--research) (10)
 - [Browser Automation](#browser-automation) (6)
 - [Cloud & DevOps](#cloud--devops) (6)
 - [AI & Agents](#ai--agents) (5)
@@ -53,6 +53,22 @@ Code, docs and repo tooling for coding agents. [See this category on bestmcpserv
 - **[Wix MCP](https://bestmcpservers.ai/servers/wix)** · `Official` · [GitHub](https://github.com/wix/wix-mcp) · ★ 16 — Search Wix docs, write Wix code and call APIs on Wix sites.
 - **[GitLab MCP](https://bestmcpservers.ai/servers/gitlab)** · `Official` · [Vendor docs](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/) — GitLab's built-in MCP server for projects, issues and merge requests.
 
+## Search & Research
+
+Web search, news and research APIs for agents. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/search).
+
+- **[Exa MCP](https://bestmcpservers.ai/servers/exa)** · `Official` · [GitHub](https://github.com/exa-labs/exa-mcp-server) · ★ 5,331 — Web search, content fetching and multi-step research from Exa.
+- **[arXiv MCP](https://bestmcpservers.ai/servers/arxiv)** · [GitHub](https://github.com/blazickjp/arxiv-mcp-server) · ★ 3,340 — Search, download and read arXiv papers from your agent.
+- **[Bright Data MCP](https://bestmcpservers.ai/servers/brightdata)** · `Official` · [GitHub](https://github.com/brightdata/brightdata-mcp) · ★ 2,805 — Real-time web search, scraping and browser automation.
+- **[Perplexity MCP](https://bestmcpservers.ai/servers/perplexity)** · `Official` · [GitHub](https://github.com/perplexityai/modelcontextprotocol) · ★ 2,693 — Real-time web search, reasoning and research via the Perplexity API Platform.
+- **[Tavily MCP](https://bestmcpservers.ai/servers/tavily)** · `Official` · [GitHub](https://github.com/tavily-ai/tavily-mcp) · ★ 2,518 — Real-time web search, extraction, mapping and crawling.
+- **[Brave Search MCP](https://bestmcpservers.ai/servers/brave-search)** · `Official` · [GitHub](https://github.com/brave/brave-search-mcp-server) · ★ 1,633 — Web, local, image, video and news search from the Brave Search API.
+- **[SearXNG MCP](https://bestmcpservers.ai/servers/searxng)** · [GitHub](https://github.com/ihor-sokoliuk/mcp-searxng) · ★ 1,418 — Privacy-respecting web search through a SearXNG instance.
+- **[YouTube Transcript MCP](https://bestmcpservers.ai/servers/youtube-transcript)** · [GitHub](https://github.com/jkawamoto/mcp-youtube-transcript) · ★ 508 — Fetch YouTube transcripts and metadata for LLM workflows.
+- **[SerpApi MCP](https://bestmcpservers.ai/servers/serpapi)** · `Official` · [GitHub](https://github.com/serpapi/serpapi-mcp) · ★ 196 — Search engine results and data extraction via SerpApi.
+- **[Oxylabs MCP](https://bestmcpservers.ai/servers/oxylabs)** · `Official` · [GitHub](https://github.com/oxylabs/oxylabs-mcp) · ★ 106 — Clean, structured data from any website through Oxylabs.
+- **[Leadsets MCP](https://github.com/leadsets/leadsets-mcp)** · `Official` · [GitHub](https://github.com/leadsets/leadsets-mcp) · ★ 0 — Remote MCP server for B2B people and company search, enrichment, work email verification and company website scraping.
+
 ## Databases
 
 Query and manage Postgres, MySQL, MongoDB, vector stores and more. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/databases).
@@ -82,21 +98,6 @@ Notes, tasks, calendars and project tools. [See this category on bestmcpservers.
 - **[Trello MCP](https://bestmcpservers.ai/servers/trello)** · [GitHub](https://github.com/delorenj/mcp-server-trello) · ★ 448 — Full access to Trello boards, cards, lists and checklists.
 - **[monday.com MCP](https://bestmcpservers.ai/servers/monday)** · `Official` · [GitHub](https://github.com/mondaycom/mcp) · ★ 440 — monday.com's framework for connecting agents to your work OS.
 - **[Linear MCP](https://bestmcpservers.ai/servers/linear)** · `Official` · [Vendor docs](https://linear.app/docs/mcp) — Linear's hosted MCP server for finding, creating and updating issues.
-
-## Search & Research
-
-Web search, news and research APIs for agents. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/search).
-
-- **[Exa MCP](https://bestmcpservers.ai/servers/exa)** · `Official` · [GitHub](https://github.com/exa-labs/exa-mcp-server) · ★ 5,331 — Web search, content fetching and multi-step research from Exa.
-- **[arXiv MCP](https://bestmcpservers.ai/servers/arxiv)** · [GitHub](https://github.com/blazickjp/arxiv-mcp-server) · ★ 3,340 — Search, download and read arXiv papers from your agent.
-- **[Bright Data MCP](https://bestmcpservers.ai/servers/brightdata)** · `Official` · [GitHub](https://github.com/brightdata/brightdata-mcp) · ★ 2,805 — Real-time web search, scraping and browser automation.
-- **[Perplexity MCP](https://bestmcpservers.ai/servers/perplexity)** · `Official` · [GitHub](https://github.com/perplexityai/modelcontextprotocol) · ★ 2,693 — Real-time web search, reasoning and research via the Perplexity API Platform.
-- **[Tavily MCP](https://bestmcpservers.ai/servers/tavily)** · `Official` · [GitHub](https://github.com/tavily-ai/tavily-mcp) · ★ 2,518 — Real-time web search, extraction, mapping and crawling.
-- **[Brave Search MCP](https://bestmcpservers.ai/servers/brave-search)** · `Official` · [GitHub](https://github.com/brave/brave-search-mcp-server) · ★ 1,633 — Web, local, image, video and news search from the Brave Search API.
-- **[SearXNG MCP](https://bestmcpservers.ai/servers/searxng)** · [GitHub](https://github.com/ihor-sokoliuk/mcp-searxng) · ★ 1,418 — Privacy-respecting web search through a SearXNG instance.
-- **[YouTube Transcript MCP](https://bestmcpservers.ai/servers/youtube-transcript)** · [GitHub](https://github.com/jkawamoto/mcp-youtube-transcript) · ★ 508 — Fetch YouTube transcripts and metadata for LLM workflows.
-- **[SerpApi MCP](https://bestmcpservers.ai/servers/serpapi)** · `Official` · [GitHub](https://github.com/serpapi/serpapi-mcp) · ★ 196 — Search engine results and data extraction via SerpApi.
-- **[Oxylabs MCP](https://bestmcpservers.ai/servers/oxylabs)** · `Official` · [GitHub](https://github.com/oxylabs/oxylabs-mcp) · ★ 106 — Clean, structured data from any website through Oxylabs.
 
 ## Browser Automation
 
