@@ -1109,6 +1109,18 @@
       "official": true,
       "category": "comms",
       "description": "Remote MCP server for LinkedIn and email outreach: campaigns, sequences, leads, unified inbox and analytics."
+    },
+    {
+      "slug": "orkas-videostudio",
+      "name": "OrkasVideoStudio",
+      "profile": "https://bestmcpservers.ai/servers/orkas-videostudio",
+      "repo": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+      "docs": "https://github.com/Orkas-AI/Orkas-VideoStudio#drive-it-from-claude-code-codex-or-any-coding-agent",
+      "stars": 676,
+      "stars_are_parent_repo": true,
+      "official": true,
+      "category": "design-media",
+      "description": "Create motion-graphics scenes and edit local video footage from a coding agent over stdio MCP."
     }
   ]
 }

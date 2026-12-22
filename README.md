@@ -5,7 +5,7 @@
 
 A curated list of Model Context Protocol (MCP) servers for Claude, Cursor, VS Code and other AI clients. Browse every server with logos, tools, auth requirements and per-client install configs on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
-This list has **85 servers** (66 official vendor servers and 19 community servers). Servers are sorted by GitHub stars, highest first. `Official` marks a server published by the vendor of the product it connects to. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
+This list has **86 servers** (67 official vendor servers and 19 community servers). Servers are sorted by GitHub stars, highest first. `Official` marks a server published by the vendor of the product it connects to. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
 
 Know a server that belongs here? **[Submit it with a pull request](#how-to-submit)** and it can be listed here and on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
@@ -18,9 +18,9 @@ Know a server that belongs here? **[Submit it with a pull request](#how-to-submi
 - [Browser Automation](#browser-automation) (6)
 - [Cloud & DevOps](#cloud--devops) (6)
 - [AI & Agents](#ai--agents) (5)
+- [Design, Image & Media](#design-image--media) (5)
 - [Files & Documents](#files--documents) (5)
 - [Monitoring & Observability](#monitoring--observability) (5)
-- [Design, Image & Media](#design-image--media) (4)
 - [Finance & Payments](#finance--payments) (3)
 - [Communication & Messaging](#communication--messaging) (2)
 - [Maps, Travel & Weather](#maps-travel--weather) (1)
@@ -130,6 +130,16 @@ Model APIs, agent frameworks and orchestration. [See this category on bestmcpser
 - **[Basic Memory](https://bestmcpservers.ai/servers/basic-memory)** · [GitHub](https://github.com/basicmachines-co/basic-memory) · ★ 4,931 — Local-first, Markdown-based knowledge graph shared by you and your AI.
 - **[Hugging Face MCP](https://bestmcpservers.ai/servers/hugging-face)** · `Official` · [GitHub](https://github.com/huggingface/hf-mcp-server) · ★ 330 — Connect your LLM to the Hugging Face Hub and Gradio apps.
 
+## Design, Image & Media
+
+Design tools, image, audio and video.
+
+- **[tldraw MCP](https://bestmcpservers.ai/servers/tldraw)** · `Official` · [GitHub](https://github.com/tldraw/tldraw) · ★ 51,841 (parent repo) — An interactive tldraw canvas for agents, via the MCP app spec.
+- **[AntV Chart MCP](https://bestmcpservers.ai/servers/antv-chart)** · [GitHub](https://github.com/antvis/mcp-server-chart) · ★ 4,442 — Generate charts and diagrams with AntV through MCP tools.
+- **[Figma MCP](https://bestmcpservers.ai/servers/figma)** · `Official` · [GitHub](https://github.com/figma/mcp-server-guide) · ★ 2,629 — Give coding agents design context from your Figma files.
+- **[OrkasVideoStudio](https://bestmcpservers.ai/servers/orkas-videostudio)** · `Official` · [GitHub](https://github.com/Orkas-AI/Orkas-VideoStudio) · ★ 676 (parent repo) — Create motion-graphics scenes and edit local video footage from a coding agent over stdio MCP.
+- **[MartLLM MCP](https://bestmcpservers.ai/servers/martllm)** · `Official` · [GitHub](https://github.com/AL-Global-Org/martllm) · ★ 1 — Price an image, video, music or speech call on a market of sellers, then run it under a spend ceiling.
+
 ## Files & Documents
 
 Read, convert and manage files, PDFs and cloud storage. [See this category on bestmcpservers.ai](https://bestmcpservers.ai/category/files).
@@ -149,15 +159,6 @@ Errors, logs, metrics, traces and product analytics. [See this category on bestm
 - **[Grafana MCP](https://bestmcpservers.ai/servers/grafana)** · `Official` · [GitHub](https://github.com/grafana/mcp-grafana) · ★ 3,770 — Query dashboards, datasources and alerts in your Grafana instance.
 - **[Sentry MCP](https://bestmcpservers.ai/servers/sentry)** · `Official` · [GitHub](https://github.com/getsentry/toolkit) · ★ 991 — Bring Sentry issues and error context into your coding agent.
 - **[Prometheus MCP](https://bestmcpservers.ai/servers/prometheus)** · [GitHub](https://github.com/pab1it0/prometheus-mcp-server) · ★ 529 — Query Prometheus metrics with PromQL from your assistant.
-
-## Design, Image & Media
-
-Design tools, image, audio and video.
-
-- **[tldraw MCP](https://bestmcpservers.ai/servers/tldraw)** · `Official` · [GitHub](https://github.com/tldraw/tldraw) · ★ 51,841 (parent repo) — An interactive tldraw canvas for agents, via the MCP app spec.
-- **[AntV Chart MCP](https://bestmcpservers.ai/servers/antv-chart)** · [GitHub](https://github.com/antvis/mcp-server-chart) · ★ 4,442 — Generate charts and diagrams with AntV through MCP tools.
-- **[Figma MCP](https://bestmcpservers.ai/servers/figma)** · `Official` · [GitHub](https://github.com/figma/mcp-server-guide) · ★ 2,629 — Give coding agents design context from your Figma files.
-- **[MartLLM MCP](https://bestmcpservers.ai/servers/martllm)** · `Official` · [GitHub](https://github.com/AL-Global-Org/martllm) · ★ 1 — Price an image, video, music or speech call on a market of sellers, then run it under a spend ceiling.
 
 ## Finance & Payments
 
