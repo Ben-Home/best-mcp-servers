@@ -1089,7 +1089,7 @@
     {
       "slug": "martllm",
       "name": "MartLLM MCP",
-      "profile": "https://bestmcpservers.ai/servers/martllm",
+      "profile": null,
       "repo": "https://github.com/AL-Global-Org/martllm",
       "docs": "https://martllm.com/docs/mcp",
       "stars": 1,
@@ -1113,7 +1113,7 @@
     {
       "slug": "orkas-videostudio",
       "name": "OrkasVideoStudio",
-      "profile": "https://bestmcpservers.ai/servers/orkas-videostudio",
+      "profile": null,
       "repo": "https://github.com/Orkas-AI/Orkas-VideoStudio",
       "docs": "https://github.com/Orkas-AI/Orkas-VideoStudio#drive-it-from-claude-code-codex-or-any-coding-agent",
       "stars": 676,
@@ -1137,7 +1137,7 @@
     {
       "slug": "kite",
       "name": "Kite MCP",
-      "profile": "https://bestmcpservers.ai/servers/kite",
+      "profile": null,
       "repo": "https://github.com/kitedotnew/kite-agent-plugins",
       "docs": "https://kite.new",
       "stars": 0,
@@ -1145,6 +1145,102 @@
       "official": true,
       "category": "design-media",
       "description": "Hosted MCP server that lets Claude, ChatGPT, Cursor or Codex draw editable layers on the Kite design canvas."
+    },
+    {
+      "slug": "transcriptfetch",
+      "name": "TranscriptFetch",
+      "profile": null,
+      "repo": "https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp",
+      "docs": "https://transcriptfetch.com",
+      "stars": 15,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "dev-tools",
+      "description": "One transcript API for YouTube, TikTok and Instagram, from one video to whole channels."
+    },
+    {
+      "slug": "b2b-influencers",
+      "name": "B2B Influencers",
+      "profile": null,
+      "repo": null,
+      "docs": "https://b2binfluencer.marketing/for-agents/",
+      "stars": null,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "search",
+      "description": "Search B2B creators, newsletters and podcasts by topic and review sponsor mentions and published sponsorship rates."
+    },
+    {
+      "slug": "mypropedge",
+      "name": "MyPropEdge",
+      "profile": null,
+      "repo": null,
+      "docs": "https://edge.mypropguard.io/ai",
+      "stars": null,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "search",
+      "description": "Read-only prop-firm rules research tools for comparing tracked firms, checking rule profiles and validating trading strategies."
+    },
+    {
+      "slug": "open-shop",
+      "name": "Open Shop MCP Server",
+      "profile": null,
+      "repo": null,
+      "docs": "https://buyopenshop.com/for-agents",
+      "stars": null,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "productivity",
+      "description": "Remote MCP server for Open Shop replacement parts: find matching parts, check fit, quote orders, create checkout links and check order status."
+    },
+    {
+      "slug": "peeve",
+      "name": "Peeve",
+      "profile": null,
+      "repo": null,
+      "docs": "https://docs.peeve.ai/mcp/overview",
+      "stars": null,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "productivity",
+      "description": "Remote MCP server for Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom."
+    },
+    {
+      "slug": "api-market-mcp-gateway",
+      "name": "API.market MCP Gateway",
+      "profile": null,
+      "repo": null,
+      "docs": "https://api.market/mcp",
+      "stars": null,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "dev-tools",
+      "description": "Hosted remote MCP server giving AI agents access to the API.market catalog of 3,110+ APIs and 15,100+ tools across 44 categories."
+    },
+    {
+      "slug": "bitpont",
+      "name": "Bitpont",
+      "profile": null,
+      "repo": "https://github.com/bitpont/mcp-server",
+      "docs": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "stars": 0,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "finance",
+      "description": "Compare token swap and bridge quotes, inspect lending markets and check permissions needed for wallet-approved actions."
+    },
+    {
+      "slug": "lead-scorer",
+      "name": "Lead Scorer MCP",
+      "profile": null,
+      "repo": "https://github.com/nymphar-ai/lead-scorer-plugin",
+      "docs": "https://lead-scorer.com/docs/mcp",
+      "stars": 0,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "productivity",
+      "description": "Hosted B2B acquisition connector to monitor market conversations, schedule LinkedIn content, score prospects and track opportunities."
     }
   ]
 }

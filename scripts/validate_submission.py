@@ -166,6 +166,11 @@ def build_comment(items, readme_note=None):
 
 
 def post_comment(number, text):
+    summary = os.environ.get('GITHUB_STEP_SUMMARY')
+    if summary:
+        with open(summary, 'a', encoding='utf-8') as sf:
+            sf.write(text + '
+')
     status, comments = api("GET", f"/repos/{REPO}/issues/{number}/comments?per_page=100")
     if status == 200:
         for c in comments:

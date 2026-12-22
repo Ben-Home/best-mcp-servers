@@ -3,7 +3,7 @@ name: Validate submission
 on:
   issues:
     types: [opened, labeled, reopened]
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
   workflow_dispatch:
 
@@ -19,12 +19,11 @@ concurrency:
 jobs:
   validate:
     if: >-
-      github.event_name == 'pull_request_target' ||
+      github.event_name == 'pull_request' ||
       github.event_name == 'workflow_dispatch' ||
       (github.event_name == 'issues' && (github.event.action != 'labeled' || github.event.label.name == 'submission'))
     runs-on: ubuntu-latest
     steps:
-      # For pull_request_target, check out the base branch only, never the PR's code.
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
