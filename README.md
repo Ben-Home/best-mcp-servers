@@ -5,14 +5,14 @@
 
 A curated list of Model Context Protocol (MCP) servers for Claude, Cursor, VS Code and other AI clients. Browse every server with logos, tools, auth requirements and per-client install configs on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
-This list has **96 servers** (77 official vendor servers and 19 community servers). Servers are sorted by GitHub stars, highest first. `Official` marks a server published by the vendor of the product it connects to. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
+This list has **97 servers** (78 official vendor servers and 19 community servers). Servers are sorted by GitHub stars, highest first. `Official` marks a server published by the vendor of the product it connects to. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
 
 Know a server that belongs here? **[Submit it with a pull request](#how-to-submit)** and it can be listed here and on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
 ## Contents
 
 - [Developer Tools](#developer-tools) (19)
-- [Productivity & Project Management](#productivity--project-management) (13)
+- [Productivity & Project Management](#productivity--project-management) (14)
 - [Search & Research](#search--research) (13)
 - [Databases](#databases) (10)
 - [Browser Automation](#browser-automation) (6)
@@ -69,6 +69,7 @@ Notes, tasks, calendars and project tools. [See this category on bestmcpservers.
 - **[Trello MCP](https://bestmcpservers.ai/servers/trello)** · [GitHub](https://github.com/delorenj/mcp-server-trello) · ★ 448 — Full access to Trello boards, cards, lists and checklists.
 - **[monday.com MCP](https://bestmcpservers.ai/servers/monday)** · `Official` · [GitHub](https://github.com/mondaycom/mcp) · ★ 440 — monday.com's framework for connecting agents to your work OS.
 - **[Lead Scorer MCP](https://github.com/nymphar-ai/lead-scorer-plugin)** · `Official` · [GitHub](https://github.com/nymphar-ai/lead-scorer-plugin) · ★ 0 — Hosted B2B acquisition connector to monitor market conversations, schedule LinkedIn content, score prospects and track opportunities.
+- **[CorpusIQ](https://bestmcpservers.ai/servers/corpusiq)** · `Official` · [Vendor docs](https://docs.corpusiq.io/mcp) — Hosted remote MCP server that connects 40+ business platforms through one OAuth flow and exposes 121 tools for CRM, analytics, ads, email and finance data.
 - **[Linear MCP](https://bestmcpservers.ai/servers/linear)** · `Official` · [Vendor docs](https://linear.app/docs/mcp) — Linear's hosted MCP server for finding, creating and updating issues.
 - **[Open Shop MCP Server](https://buyopenshop.com/for-agents)** · `Official` · [Vendor docs](https://buyopenshop.com/for-agents) — Remote MCP server for Open Shop replacement parts: find matching parts, check fit, quote orders, create checkout links and check order status.
 - **[Peeve](https://docs.peeve.ai/mcp/overview)** · `Official` · [Vendor docs](https://docs.peeve.ai/mcp/overview) — Remote MCP server for Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom.

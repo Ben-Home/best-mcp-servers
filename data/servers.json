@@ -319,6 +319,18 @@
       "description": "Up-to-date, version-specific library docs for your coding agent."
     },
     {
+      "slug": "corpusiq",
+      "name": "CorpusIQ",
+      "profile": "https://bestmcpservers.ai/servers/corpusiq",
+      "repo": null,
+      "docs": "https://docs.corpusiq.io/mcp",
+      "stars": null,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "productivity",
+      "description": "Hosted remote MCP server that connects 40+ business platforms through one OAuth flow and exposes 121 tools for CRM, analytics, ads, email and finance data."
+    },
+    {
       "slug": "dbhub",
       "name": "DBHub",
       "profile": "https://bestmcpservers.ai/servers/dbhub",
